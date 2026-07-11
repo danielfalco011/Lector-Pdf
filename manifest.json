@@ -29,5 +29,6 @@
     "minimal-ui",
     "browser",
     "window-controls-overlay"
-  ]
+  ],
+  "description": "Lector simple y gratuito de Epub."
 }
